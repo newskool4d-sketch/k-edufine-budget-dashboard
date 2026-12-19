@@ -1,10 +1,10 @@
 {
   "app_id": "k-edufine-budget-dashboard",
-  "version": "10.3.0",
-  "tag": "v10.3.0",
+  "version": "10.3.1",
+  "tag": "v10.3.1",
   "repository": "newskool4d-sketch/k-edufine-budget-dashboard",
   "asset_name": "budget-dashboard.exe",
   "update_protocol": 1,
-  "sha256": "2321ad0b9dd19f934e3b6c0e52b4f0a80b80b5e37ad3ee030b8dbf49840e535c",
-  "size": 39152555
+  "sha256": "cfa4e6455d9988e57bd96a6b07126adb802f41d0d9132ed75a0cd87671e31490",
+  "size": 39152358
 }
